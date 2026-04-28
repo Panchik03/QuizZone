@@ -1,0 +1,25 @@
+# Build output
+bin/
+obj/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+server.log
+
+# User secrets & env
+appsettings.Development.json
+.env
+
+# VS / Rider
+.vs/
+.idea/
+*.user
+
+# OS
+Thumbs.db
+.DS_Store

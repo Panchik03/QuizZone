@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet restore *)",
+      "Bash(dotnet build *)",
+      "Bash(dotnet run *)",
+      "Bash(curl -s http://localhost:5000/api/categories)",
+      "Bash(curl -s http://localhost:5232/api/categories)",
+      "Bash(echo \"PID=$!\")",
+      "Read(//tmp/**)",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s http://localhost:5000/api/quizzes/popular)",
+      "Bash(curl -s http://localhost:5000/api/leaderboard)",
+      "Bash(curl -s http://localhost:5000/api/stats)",
+      "Bash(curl -s -X POST http://localhost:5000/api/auth/login -H 'Content-Type: application/json' -d '{\"email\":\"yusuf@example.com\",\"password\":\"password123\"}')",
+      "Bash(curl -s -X POST http://localhost:5000/api/sessions/start -H 'Content-Type: application/json' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjQiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiWXVzdWYiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJ5dXN1ZkBleGFtcGxlLmNvbSIsImV4cCI6MTc3Nzk3MzY0OSwiaXNzIjoiUXVpelpvbmVBUEkiLCJhdWQiOiJRdWl6Wm9uZUNsaWVudCJ9.IS-p0Eumyyft-HrvSvZTLJazMLCwzRZtOhfFc6s8qEE' -d '{\"quizId\":1}')",
+      "Bash(curl -s -X POST http://localhost:5000/api/sessions/1/answer -H 'Content-Type: application/json' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjQiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiWXVzdWYiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJ5dXN1ZkBleGFtcGxlLmNvbSIsImV4cCI6MTc3Nzk3MzY0OSwiaXNzIjoiUXVpelpvbmVBUEkiLCJhdWQiOiJRdWl6Wm9uZUNsaWVudCJ9.IS-p0Eumyyft-HrvSvZTLJazMLCwzRZtOhfFc6s8qEE' -d '{\"answerId\":2}')",
+      "Bash(curl -s -X POST http://localhost:5000/api/auth/login -H 'Content-Type: application/json' -d '{\"email\":\"yusuf@example.com\",\"password\":\"wrong\"}')",
+      "Bash(curl -s http://localhost:5000/api/users/me)",
+      "Bash(kill %1)",
+      "Bash(rm -f /tmp/quizzone.log)",
+      "Bash(start *)",
+      "Bash(curl *)",
+      "Bash(taskkill /F /IM \"QuizZone.API.exe\")",
+      "PowerShell(Stop-Process *)",
+      "PowerShell(Copy-Item *)",
+      "Bash(pkill -f \"QuizZone.API\")",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'Total quizzes: {len\\(d\\)}'\\); [print\\(f'  - {q[\\\\\"title\\\\\"]} \\(plays:{q[\\\\\"playCount\\\\\"]}\\)'\\) for q in d]\")",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
